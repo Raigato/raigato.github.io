@@ -31,7 +31,7 @@ TypeScript, React, Next.js, AWS, Vercel, Generative AI, Claude, HubSpot, SEO, GE
 - **Growth Engineering Platform**: Built from scratch at Swile — a global platform to modernize marketing operations and dramatically increase team velocity. Powers acquisition campaigns, landing pages, and growth experiments at scale. Live at swile.co.
 - **Casinoël by Swile**: A holiday-season interactive web experience for Swile: a roulette game where every player wins a gift. Implemented end-to-end from random generation logic to full animated frontend.
 - **La Route des Golfs**: A marketplace to sell golf experiences across French destinations — built from scratch. Covers tee times, stays, and curated itineraries for golf tourism in France.
-- **Studiz App**: A free iOS app to help students learn with a gamified approach. Create and share quizzes to learn faster and more efficiently. Live at mystudiz.com.
+- **Studiz App**: A free iOS app to help students learn with a gamified approach. Create and share quizzes to learn faster and more efficiently.
 
 ## Contact
 
