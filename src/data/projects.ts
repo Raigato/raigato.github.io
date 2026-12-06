@@ -50,7 +50,6 @@ export const projects: Project[] = [
     tags: ["Swift", "Firebase", "AWS API"],
     thumbnail: "/images/projects/studiz.jpg",
     alt: "Screenshot of Studiz gamified quiz app for students",
-    url: "https://mystudiz.com/",
     github: "https://github.com/Raigato/myStudizApp",
   },
 ];
