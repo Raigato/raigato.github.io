@@ -35,7 +35,7 @@ test.describe("Accessibility", () => {
             `[${v.impact}] ${v.id}: ${v.description}\n  Nodes: ${v.nodes.map((n) => n.html).join(", ")}`,
         )
         .join("\n\n");
-      console.error("Axe violations:\n" + report);
+      console.error(`Axe violations:\n${report}`);
     }
 
     expect(results.violations).toEqual([]);
@@ -87,7 +87,7 @@ test.describe("Accessibility — Light mode", () => {
             `[${v.impact}] ${v.id}: ${v.description}\n  Nodes: ${v.nodes.map((n) => n.html).join(", ")}`,
         )
         .join("\n\n");
-      console.error("Axe violations (light mode):\n" + report);
+      console.error(`Axe violations (light mode):\n${report}`);
     }
 
     expect(results.violations).toEqual([]);
