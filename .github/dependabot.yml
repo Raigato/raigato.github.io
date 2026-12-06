@@ -13,6 +13,10 @@ updates:
           - minor
           - patch
     open-pull-requests-limit: 10
+    ignore:
+      # @astrojs/check (Volar) only supports TypeScript <7; remove once it does
+      - dependency-name: typescript
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: github-actions
     directory: /
