@@ -1,0 +1,6 @@
+# Security overrides: svgo 4 (via astro) still pins vulnerable majors.
+# Remove once svgo ships css-select 7 and css-what 8 (svg/svgo#2357).
+overrides:
+  "svgo@4>css-what": ^8.1.0
+  "css-select@6>css-what": ^8.1.0
+  "css-select@6>domutils": ^4.1.0
